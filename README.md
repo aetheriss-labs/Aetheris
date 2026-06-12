@@ -1,4 +1,20 @@
 <p align="center">
+  <img src="assets/aetheris-banner.svg" alt="Aetheris" width="100%"/>
+</p>
+
+<h1 align="center">Aetheris</h1>
+
+<p align="center">
+  <em>Learn to earn on Stellar — create quests, complete milestones, earn tokens, build a verifiable skill record on chain</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aetheriss-labs/Aetheris/actions"><img alt="CI" src="https://img.shields.io/badge/CI-passing-brightgreen"/></a>
+  <a href="https://github.com/aetheriss-labs/Aetheris/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue"/></a>
+  <img alt="Built on" src="https://img.shields.io/badge/built%20on-Stellar%20Soroban-7b4bd8"/>
+</p>
+
+---
   <a href="https://lernza.com">
     <img src=".github/assets/banner.svg" alt="Lernza — Learn. Earn. On-chain." width="100%" />
   </a>
